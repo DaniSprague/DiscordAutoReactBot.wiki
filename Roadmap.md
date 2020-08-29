@@ -1,0 +1,13 @@
+The [Issues](https://github.com/DaniSprague/DiscordAutoReactBot/issues) page, specifically regarding [Milestones](https://github.com/DaniSprague/DiscordAutoReactBot/milestones) is a good place to reference for more features.
+
+## v1.0
+
+- Finish creating a basic wiki.
+- Create a Docker installation.
+- Host the bot (potentially on Azure).
+
+## v1.1
+
+- Allow users to have multiple emoji options.
+- Allow an option between deleting all data and temporarily disabling the bot.
+- Allow a command to delete the last reaction.
