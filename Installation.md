@@ -1,0 +1,29 @@
+## Add the Hosted Installation to Your Server
+
+Coming soon!
+
+## Docker Installation
+
+Coming soon!
+
+## Manual Installation (not recommended)
+
+In order to get AutoReact running on a local machine, the following steps should work:
+
+1. Pull this repository onto a local machine.
+2. Create the `.env` file with the private key info.
+    * The `.env` file should be in the same directory as `bot.py`.
+    * The format of `.env` should be two lines as follows:
+
+    ```none
+    DISCORD_TOKEN=[PRIVATE_TOKEN]
+
+    ```
+
+    * The private token can be found on the Discord Developer Portal
+
+3. Install [`discord.py`](https://discordpy.readthedocs.io/en/latest/index.html), [`emoji`](https://github.com/carpedm20/emoji/), and [`python-dotenv`](https://saurabh-kumar.com/python-dotenv/) using a Python package manager.
+4. Change the save location of the database within _open_db() to 'AutoReact_prod.db'.
+5. Run `bot.py` from a command line.
+
+[This article](https://realpython.com/how-to-make-a-discord-bot-python/) provides additional details on handling the Discord Developer Portal to get the bot running on a local installation. It also covers how to add the bot to a Discord server.
