@@ -4,7 +4,23 @@ Coming soon!
 
 ## Docker Installation
 
-Coming soon!
+Docker must already be installed.
+
+1. Pull this repository onto a local machine.
+2. Create the `.env` file with the private key info.
+    * The `.env` file should be in a different directory with itself only.
+    * The format of `.env` should be two lines as follows:
+
+    ```none
+    DISCORD_TOKEN=[PRIVATE_TOKEN]
+
+    ```
+
+    * The private token can be found on the Discord Developer Portal
+3. Run ```docker build -t auto-react .``` with the working directory set where this repository was pulled.
+4. Run ```docker run -dp 80:80 -v <directory where .env was made>:/usr/src/autoreact/bind auto-react```.
+
+The log file and database will be stored in the directory where the env was.
 
 ## Manual Installation (not recommended)
 
