@@ -1,6 +1,6 @@
 ## Add the Hosted Installation to Your Server
 
-Coming soon!
+[Click here](https://discord.com/oauth2/authorize?client_id=701967721960570912&permissions=68672&scope=bot) to invite the bot (AutoReact#6384) to your server! You must have "Manage Server" permissions to do so.
 
 ## Docker Installation
 
@@ -18,9 +18,9 @@ Docker must already be installed.
 
     * The private token can be found on the Discord Developer Portal
 3. Run ```docker build -t auto-react .``` with the working directory set where this repository was pulled.
-4. Run ```docker run -dp 80:80 -v <directory where .env was made>:/usr/src/autoreact/bind auto-react```.
+4. Run ```docker run -dp 80:80 -v <directory where .env is>:/usr/src/autoreact/bind auto-react```.
 
-The log file and database will be stored in the directory where the env was.
+The log file and database will be stored in the directory where the env is.
 
 ## Manual Installation (not recommended)
 
@@ -39,7 +39,6 @@ In order to get AutoReact running on a local machine, the following steps should
     * The private token can be found on the Discord Developer Portal
 
 3. Install [`discord.py`](https://discordpy.readthedocs.io/en/latest/index.html), [`emoji`](https://github.com/carpedm20/emoji/), and [`python-dotenv`](https://saurabh-kumar.com/python-dotenv/) using a Python package manager.
-4. Change the save location of the database within _open_db() to 'AutoReact_prod.db'.
-5. Run `bot.py` from a command line.
+4. Run `bot.py` from a command line.
 
 [This article](https://realpython.com/how-to-make-a-discord-bot-python/) provides additional details on handling the Discord Developer Portal to get the bot running on a local installation. It also covers how to add the bot to a Discord server.
