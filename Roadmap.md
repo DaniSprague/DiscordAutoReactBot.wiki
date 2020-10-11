@@ -1,6 +1,6 @@
 The [Issues](https://github.com/DaniSprague/DiscordAutoReactBot/issues) page, specifically regarding [Milestones](https://github.com/DaniSprague/DiscordAutoReactBot/milestones) is a good place to reference for more features.
 
-## v1.0
+## v1.0 - Done 2020-10-11
 
 - Finish creating a basic wiki.
 - Create a Docker installation.
